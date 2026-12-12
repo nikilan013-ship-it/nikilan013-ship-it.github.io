@@ -14,6 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffc42e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ffc42e'/%3E%3Cpath d='M9 24V8l14 16V8' fill='none' stroke='%2316211b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600&family=JetBrains+Mono&display=swap">
@@ -28,6 +29,7 @@
     <div class="links">
       <a href="#work">Projects</a>
       <a href="#skills">Skills</a>
+      <a href="#about">About</a>
       <a href="#contact">Contact</a>
       <a href="https://github.com/nikilan013-ship-it">GitHub</a>
     </div>
@@ -36,6 +38,7 @@
       <div>
         <a href="#work">Projects</a>
         <a href="#skills">Skills</a>
+      <a href="#about">About</a>
         <a href="#contact">Contact</a>
         <a href="https://github.com/nikilan013-ship-it">GitHub</a>
       </div>
@@ -90,9 +93,9 @@
         <ul class="facts">
           <li>Ask by voice or text whether the plant needs water</li>
           <li>Photograph a leaf to get a possible problem and what to do about it</li>
-          <li>The board limits every pump run to 20 seconds, whatever the app asks</li>
+          <li>Plan a harvest and estimate the profit</li>
         </ul>
-        <p class="tools">Flutter, Firebase, Gemini, ESP8266 and C++. Built with a teammate.</p>
+        <p class="tools">Flutter, Firebase, Gemini, ESP8266 and C++. The app has 544 automated tests. Built with a teammate.</p>
         <a class="btn light" href="https://github.com/nikilan013-ship-it/smart-agro">View Smart Agro code</a>
       </div>
       <div class="phones">
@@ -105,6 +108,18 @@
           <figcaption>A leaf check that says what it sees, and how sure it is</figcaption>
         </figure>
       </div>
+    </div>
+    <div class="wrap how">
+      <div>
+        <h3>How it works</h3>
+        <ol>
+          <li><b>Measure</b> Sensors read temperature, humidity, soil moisture and rain</li>
+          <li><b>Send</b> The ESP8266 board sends each reading over Wi-Fi to Firebase</li>
+          <li><b>Explain</b> The app shows the readings, warns about risks and answers questions</li>
+          <li><b>Water</b> The pump runs for 20 seconds at most, then rests for 10 minutes</li>
+        </ol>
+      </div>
+      <a href="img/circuit.webp" aria-label="Open the circuit diagram full size"><img loading="lazy" src="img/circuit.webp" width="1460" height="752" alt="Circuit diagram: temperature, soil and rain sensors wired to an ESP8266 board, with a relay that switches a battery-powered pump"></a>
     </div>
   </section>
 
@@ -154,7 +169,21 @@ python cloudpool.py mount</code></pre>
         <div style="--wire:#2459c9"><dt>Automation</dt><dd>Scripts that take over backups, files and repeated work</dd><dd class="with">Python, PowerShell</dd></div>
         <div style="--wire:#16211b"><dt>Sensor hardware</dt><dd>Wi-Fi boards that read sensors and control small devices</dd><dd class="with">ESP8266, C++, PlatformIO</dd></div>
       </dl>
-      <p class="now">Right now I'm building KADAI AI and learning how AI can help online shops.</p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap split-head">
+      <h2>About me</h2>
+      <div>
+        <p class="lead">I'm Nikilan, a developer from India. I like taking an idea all the way to something people can use, from the wiring to the screen.</p>
+        <dl>
+          <div><dt>Building now</dt><dd>KADAI AI</dd></div>
+          <div><dt>Learning</dt><dd>How AI can help online shops</dd></div>
+          <div><dt>Looking for</dt><dd>Jobs, paid projects and collaborations</dd></div>
+          <div><dt>Open source</dt><dd><a href="https://github.com/nikilan013-ship-it/smart-agro">Smart Agro</a> and <a href="https://github.com/nikilan013-ship-it/cloudpool">CloudPool</a>, free to use under the MIT license</dd></div>
+        </dl>
+      </div>
     </div>
   </section>
 
@@ -170,7 +199,17 @@ python cloudpool.py mount</code></pre>
     </div>
   </section>
 </main>
-<footer><div class="wrap">Nikilan, India, 2026</div></footer>
+<footer>
+  <div class="wrap">
+    <span>Nikilan, India, 2026</span>
+    <nav aria-label="Elsewhere">
+      <a href="https://github.com/nikilan013-ship-it">GitHub</a>
+      <a href="https://orcid.org/0009-0008-7955-0684">ORCID</a>
+      <a href="https://buymeacoffee.com/nikilan">Buy me a coffee</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </div>
+</footer>
 <script>
 const menu = document.querySelector('.menu');
 menu.addEventListener('click', e => { if (e.target.closest('a')) menu.open = false; });
