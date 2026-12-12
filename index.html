@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ffc42e'/%3E%3Cpath d='M9 24V8l14 16V8' fill='none' stroke='%2316211b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;500;600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600&family=JetBrains+Mono&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,16 +26,27 @@
   <nav class="wrap nav" aria-label="Main">
     <a class="name" href="#top" id="top">Nikilan</a>
     <div class="links">
-      <a class="opt" href="#work">Projects</a>
-      <a class="opt" href="#skills">Skills</a>
+      <a href="#work">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
       <a href="https://github.com/nikilan013-ship-it">GitHub</a>
     </div>
+    <details class="menu">
+      <summary>Menu</summary>
+      <div>
+        <a href="#work">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/nikilan013-ship-it">GitHub</a>
+      </div>
+    </details>
   </nav>
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <p class="hello"><span lang="ta">வணக்கம்</span>, I'm Nikilan</p>
+      <p class="hello">I'm Nikilan, a developer from India</p>
       <h1>I build the app, the website and the hardware behind it</h1>
-      <p class="lead">I'm a young developer from India. My projects include a plant monitor that answers questions in Tamil, a company website, and a tool that turns several cloud accounts into one drive. <strong>I'm open for work.</strong></p>
+      <p class="lead">My projects include a plant monitor you can talk to, a company website, and a tool that turns several cloud accounts into one drive.</p>
+      <p class="open">Open for jobs and projects</p>
       <div class="actions">
         <a class="btn" href="https://github.com/nikilan013-ship-it/nikilan013-ship-it/issues/new?template=work-with-me.yml">Work with me</a>
         <a class="btn ghost" href="#work">See projects</a>
@@ -65,7 +76,7 @@
           </g>
         </g>
       </svg>
-      <img class="phone" src="img/home.webp" width="640" height="1421" alt="Smart Agro home screen in Tamil showing 31.2 degrees, 68% humidity and 52% soil moisture">
+      <img class="phone" src="img/home.webp" width="640" height="1421" alt="Smart Agro home screen showing 31.2 degrees, 68% humidity and 52% soil moisture">
     </div>
   </div>
 </header>
@@ -75,9 +86,9 @@
     <div class="wrap two">
       <div>
         <h2>Smart Agro</h2>
-        <p class="lead">Sensors watch a tulsi plant. The app shows its condition, explains problems in Tamil or English, and can switch on the water pump.</p>
+        <p class="lead">Sensors watch a tulsi plant. The app shows its condition, explains problems in plain words, and can switch on the water pump.</p>
         <ul class="facts">
-          <li>Ask by voice or text. The assistant answers from live sensor readings</li>
+          <li>Ask by voice or text whether the plant needs water</li>
           <li>Photograph a leaf to get a possible problem and what to do about it</li>
           <li>The board limits every pump run to 20 seconds, whatever the app asks</li>
         </ul>
@@ -86,11 +97,11 @@
       </div>
       <div class="phones">
         <figure>
-          <img class="phone" loading="lazy" src="img/assistant.webp" width="640" height="1421" alt="Assistant chat screen in Tamil">
-          <figcaption>“Does the plant need water?” “Soil moisture is 52%. Not now.”</figcaption>
+          <img class="phone" loading="lazy" src="img/assistant.webp" width="640" height="1421" alt="Chat screen where the assistant answers a question about watering">
+          <figcaption>Answers come from the live sensor readings</figcaption>
         </figure>
         <figure>
-          <img class="phone" loading="lazy" src="img/camera.webp" width="640" height="1421" alt="Leaf photo with a possible pest problem at 75% confidence, in Tamil">
+          <img class="phone" loading="lazy" src="img/camera.webp" width="640" height="1421" alt="Leaf photo with a possible pest problem at 75% confidence">
           <figcaption>A leaf check that says what it sees, and how sure it is</figcaption>
         </figure>
       </div>
@@ -139,7 +150,7 @@ python cloudpool.py mount</code></pre>
       <dl>
         <div style="--wire:#e2611c"><dt>Websites</dt><dd>Business sites with accounts, forms and a database</dd><dd class="with">Astro, JavaScript, TypeScript, Cloudflare</dd></div>
         <div style="--wire:#0f7a4d"><dt>Mobile apps</dt><dd>Android apps with charts, camera, voice and sign-in</dd><dd class="with">Flutter, Dart, Firebase</dd></div>
-        <div style="--wire:#d92f2f"><dt>AI assistants</dt><dd>Helpers that answer from your own data, in Tamil or English</dd><dd class="with">Gemini, Python</dd></div>
+        <div style="--wire:#d92f2f"><dt>AI assistants</dt><dd>Helpers that answer from your own data, by voice or chat</dd><dd class="with">Gemini, Python</dd></div>
         <div style="--wire:#2459c9"><dt>Automation</dt><dd>Scripts that take over backups, files and repeated work</dd><dd class="with">Python, PowerShell</dd></div>
         <div style="--wire:#16211b"><dt>Sensor hardware</dt><dd>Wi-Fi boards that read sensors and control small devices</dd><dd class="with">ESP8266, C++, PlatformIO</dd></div>
       </dl>
@@ -160,5 +171,10 @@ python cloudpool.py mount</code></pre>
   </section>
 </main>
 <footer><div class="wrap">Nikilan, India, 2026</div></footer>
+<script>
+const menu = document.querySelector('.menu');
+menu.addEventListener('click', e => { if (e.target.closest('a')) menu.open = false; });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
+</script>
 </body>
 </html>
