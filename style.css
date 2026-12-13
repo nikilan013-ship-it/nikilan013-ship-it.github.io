@@ -111,6 +111,12 @@ h4{font-size:16px;line-height:24px}
 .facts>div{display:grid;grid-template-columns:144px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
 .facts dd{color:var(--second)}
 
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:40px}
+.certs img{width:100%;border-radius:12px;box-shadow:0 0 0 1px var(--line)}
+.certs h3{margin-top:16px}
+.certs p{color:var(--second)}
+.certs p a{display:inline-block;padding:8px 0}
+
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:56px;border-radius:20px;background:var(--raised)}
 .contact .lead{margin-top:16px}
 .contact .quiet{background:var(--card)}
@@ -149,7 +155,8 @@ footer a:hover{color:var(--ink)}
   .flip .window{aspect-ratio:4/3;object-fit:cover;object-position:left top}
   .result{width:calc(100% - 24px);margin:-64px 12px 0;padding:20px}
   .chat{margin:24px 12px 0}
-  .how ol{grid-template-columns:1fr;gap:20px}
+  .how ol,.certs{grid-template-columns:1fr;gap:20px}
+  .certs{gap:40px}
   .commands{padding:4px 20px}
   .commands>div{grid-template-columns:1fr;gap:4px;padding:16px 0}
   .facts>div{grid-template-columns:112px 1fr}
